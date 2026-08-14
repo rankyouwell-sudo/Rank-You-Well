@@ -33,57 +33,6 @@
 
 <p>Technical SEO matters when problems stop good pages from being found or used. Worth checking: can service pages be indexed and reached through internal links, do they work on mobile, are important pages slow, are there broken links or thin, duplicate pages causing confusion. Fix what's actually blocking information from reaching the right searcher — not everything on a generic audit checklist.</p>
 
-<h2>The Wellness SEO Priority Framework</h2>
-
-<p>When several problems exist at once, fixing everything simultaneously rarely works. Use the problem to set the order:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>If the problem is...</th>
-      <th>Start with...</th>
-      <th>Then consider...</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>People can't find the business</td>
-      <td>Local and technical visibility</td>
-      <td>Service-page optimization</td>
-    </tr>
-    <tr>
-      <td>Wrong searches generate traffic</td>
-      <td>Search intent</td>
-      <td>Content and page targeting</td>
-    </tr>
-    <tr>
-      <td>Visitors don't understand the service</td>
-      <td>Service pages</td>
-      <td>Supporting content</td>
-    </tr>
-    <tr>
-      <td>Visitors aren't confident in the business</td>
-      <td>Expertise and trust signals</td>
-      <td>Reviews and practitioner info</td>
-    </tr>
-    <tr>
-      <td>Visitors leave without enquiring</td>
-      <td>Conversion path</td>
-      <td>Service-page experience</td>
-    </tr>
-    <tr>
-      <td>Content gets traffic but no leads</td>
-      <td>Search intent</td>
-      <td>Internal linking to commercial pages</td>
-    </tr>
-    <tr>
-      <td>Multiple locations aren't visible</td>
-      <td>Local site structure</td>
-      <td>Location and service pages</td>
-    </tr>
-  </tbody>
-</table>
-
 <p>The point isn't doing more SEO. It's fixing the constraint currently limiting growth.</p>
 
 <h2>How Do You Know Whether It's Working?</h2>
